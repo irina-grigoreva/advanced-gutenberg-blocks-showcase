@@ -1,0 +1,40 @@
+.agb-faq {
+	margin-block: 2rem;
+}
+
+.agb-faq__heading {
+	font-size: clamp(1.75rem, 3vw, 2.5rem);
+	line-height: 1.15;
+	margin: 0 0 1.25rem;
+}
+
+.agb-faq__items {
+	display: grid;
+	gap: 0.75rem;
+}
+
+.agb-faq__item {
+	background: #fff;
+	border: 1px solid #d7dde8;
+	border-radius: 8px;
+	padding: 0.25rem 1rem;
+}
+
+.agb-faq__question {
+	cursor: pointer;
+	font-weight: 700;
+	line-height: 1.4;
+	padding: 1rem 0;
+}
+
+.agb-faq__question:focus-visible {
+	outline: 3px solid #2563eb;
+	outline-offset: 4px;
+}
+
+.agb-faq__answer {
+	color: #475569;
+	line-height: 1.7;
+	margin: 0;
+	padding: 0 0 1rem;
+}

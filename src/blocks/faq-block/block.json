@@ -1,0 +1,37 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "portfolio-blocks/faq-block",
+	"title": "FAQ Block",
+	"category": "text",
+	"icon": "editor-help",
+	"description": "Accessible FAQ list using semantic details and summary elements.",
+	"textdomain": "advanced-gutenberg-blocks-showcase",
+	"editorScript": "file:../../index.js",
+	"editorStyle": "file:../../index.css",
+	"style": "file:../../style-index.css",
+	"attributes": {
+		"heading": {
+			"type": "string",
+			"default": "Frequently asked questions"
+		},
+		"items": {
+			"type": "array",
+			"default": [
+				{
+					"question": "Can these blocks be customized?",
+					"answer": "Yes. Each block stores editable attributes and exposes settings in the editor sidebar."
+				},
+				{
+					"question": "Does the FAQ need custom JavaScript?",
+					"answer": "No. The frontend uses native details and summary elements for keyboard-friendly disclosure behavior."
+				}
+			]
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ]
+	}
+}

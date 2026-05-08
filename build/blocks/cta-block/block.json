@@ -1,0 +1,52 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "portfolio-blocks/cta-block",
+	"title": "CTA Block",
+	"category": "design",
+	"icon": "megaphone",
+	"description": "Accessible call-to-action section with editable copy, link settings, colors, and alignment.",
+	"textdomain": "advanced-gutenberg-blocks-showcase",
+	"editorScript": "file:../../index.js",
+	"editorStyle": "file:../../index.css",
+	"style": "file:../../style-index.css",
+	"attributes": {
+		"heading": {
+			"type": "string",
+			"default": "Build better editorial pages"
+		},
+		"description": {
+			"type": "string",
+			"default": "Create reusable content sections with clean block controls and accessible frontend markup."
+		},
+		"buttonText": {
+			"type": "string",
+			"default": "Learn more"
+		},
+		"buttonUrl": {
+			"type": "string",
+			"default": ""
+		},
+		"opensInNewTab": {
+			"type": "boolean",
+			"default": false
+		},
+		"contentAlign": {
+			"type": "string",
+			"default": "center"
+		},
+		"backgroundColor": {
+			"type": "string",
+			"default": "#f5f7fb"
+		},
+		"textColor": {
+			"type": "string",
+			"default": "#152033"
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ]
+	}
+}

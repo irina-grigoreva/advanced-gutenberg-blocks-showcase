@@ -1,0 +1,52 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "portfolio-blocks/card-grid-block",
+	"title": "Card Grid Block",
+	"category": "design",
+	"icon": "grid-view",
+	"description": "Responsive card grid with editable cards, icon settings, columns, and spacing.",
+	"textdomain": "advanced-gutenberg-blocks-showcase",
+	"editorScript": "file:../../index.js",
+	"editorStyle": "file:../../index.css",
+	"style": "file:../../style-index.css",
+	"attributes": {
+		"heading": {
+			"type": "string",
+			"default": "Feature highlights"
+		},
+		"columns": {
+			"type": "number",
+			"default": 3
+		},
+		"spacing": {
+			"type": "number",
+			"default": 24
+		},
+		"cards": {
+			"type": "array",
+			"default": [
+				{
+					"icon": "spark",
+					"title": "Reusable blocks",
+					"text": "Compose consistent sections with focused editor controls."
+				},
+				{
+					"icon": "layout",
+					"title": "Responsive layout",
+					"text": "Grid settings adapt cleanly across desktop and mobile viewports."
+				},
+				{
+					"icon": "access",
+					"title": "Accessible markup",
+					"text": "Frontend output favors semantic HTML and predictable focus behavior."
+				}
+			]
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ]
+	}
+}
